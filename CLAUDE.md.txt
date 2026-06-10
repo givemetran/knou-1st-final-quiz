@@ -1,0 +1,24 @@
+# 방통대 기말 스터디 앱
+
+## 프로젝트 개요
+방통대 1학기 기말시험 대비 웹앱.
+md 파일을 SQLite에 파싱해서 퀴즈/요약 열람 기능 제공.
+
+## 루트 경로
+C:\Users\HOSTWAY\바탕 화면\Dev\방통대 1학기 기말\
+
+## 기술 스택
+- React + Vite + TypeScript
+- Node.js + Express
+- SQLite (better-sqlite3)
+- Tailwind CSS
+
+## 과목 목록
+JAVA, 데이터베이스, 알고리즘, 운영체제, 인공지능, 이산수학
+
+## 이산수학 주의
+docs/ 구조 없음. 루트에 md 파일 3개만 존재.
+
+## 실행
+- npm run setup : md 파싱 → SQLite 저장
+- npm run dev   : 개발서버 (포트 3000)

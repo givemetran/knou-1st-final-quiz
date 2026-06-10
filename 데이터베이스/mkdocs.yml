@@ -1,0 +1,76 @@
+site_name: 데이터베이스 치트시트
+site_description: 방통대 데이터베이스시스템 강의별 핵심 정리
+docs_dir: docs
+
+theme:
+  name: material
+  language: ko
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/weather-sunny
+        name: 다크모드로 전환
+    - scheme: slate
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/weather-night
+        name: 라이트모드로 전환
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.sections
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
+
+plugins:
+  - search:
+      lang: ja
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.mark
+  - pymdownx.critic
+  - attr_list
+
+nav:
+  - 홈: index.md
+  - 강의별 치트시트:
+    - "[1강] 데이터베이스의 이해": 1강.md
+    - "[2강] 데이터베이스 모델링": 2강.md
+    - "[3강] 관계 데이터 모델": 3강.md
+    - "[4강] SQL 기초 (DDL)": 4강.md
+    - "[5강] SQL DML": 5강.md
+    - "[6강] SQL 고급": 6강.md
+    - "[7강] 데이터베이스 설계": 7강.md
+    - "[8강] 정규화": 8강.md
+    - "[9강] 저장 객체": 9강.md
+    - "[10강] 데이터 저장": 10강.md
+    - "[11강] 인덱싱": 11강.md
+    - "[12강] 해싱과 비트맵 인덱스": 12강.md
+    - "[13강] 트랜잭션": 13강.md
+    - "[14강] 동시성 제어": 14강.md
+    - "[15강] 회복 시스템": 15강.md
+  - 주제별 요약:
+    - "1~3강 | DB 기초와 개념 모델링": summary/part1_db_basics.md
+    - "4~6강 | SQL": summary/part2_sql.md
+    - "7~8강 | DB 설계와 정규화": summary/part3_design_normalization.md
+    - "9강   | SQL 프로그래밍": summary/part4_sql_programming.md
+    - "10~12강 | 물리적 저장 & 인덱싱": summary/part5_storage_indexing.md
+    - "13~15강 | 트랜잭션 관리": summary/part6_transaction.md
+  - 기출문제:
+    - 2018년 1학기 기말: 기출/기출_2018.md
+    - 2019년 1학기 기말: 기출/기출_2019.md

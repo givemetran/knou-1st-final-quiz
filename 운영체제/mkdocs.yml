@@ -1,0 +1,86 @@
+site_name: 운영체제 학습 노트
+site_description: 방통대 3학년 1학기 운영체제 강의 요약 (1~15강)
+site_author: 학습자
+
+theme:
+  name: material
+  language: ko
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - toc.integrate
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: 다크 모드로 전환
+    - scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: 라이트 모드로 전환
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - def_list
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      permalink: true
+
+plugins:
+  - search:
+      lang: ko
+
+nav:
+  - 홈: index.md
+  - "Part 1 | OS 기초 (1~2강)":
+    - "핵심 요약": part1/summary.md
+    - "1강. 운영체제 소개": part1/chap01.md
+    - "2강. 프로세스와 쓰레드": part1/chap02.md
+  - "Part 2 | 프로세스 관리 (3~5강)":
+    - "핵심 요약": part2/summary.md
+    - "3강. 프로세스 스케줄링": part2/chap03.md
+    - "4강. 병행 프로세스 I": part2/chap04.md
+    - "5강. 병행 프로세스 II": part2/chap05.md
+  - "Part 3 | 교착상태 (6~7강)":
+    - "핵심 요약": part3/summary.md
+    - "6강. 교착상태 I": part3/chap06.md
+    - "7강. 교착상태 II": part3/chap07.md
+  - "Part 4 | 메모리 관리 (8~10강)":
+    - "핵심 요약": part4/summary.md
+    - "8강. 메모리 관리": part4/chap08.md
+    - "9강. 가상 메모리": part4/chap09.md
+    - "10강. 페이지 교체 알고리즘": part4/chap10.md
+  - "Part 5 | 입출력·파일 관리 (11~12강)":
+    - "핵심 요약": part5/summary.md
+    - "11강. 장치 관리": part5/chap11.md
+    - "12강. 저장장치 및 파일 관리": part5/chap12.md
+  - "Part 6 | 분산·보안·사례 (13~15강)":
+    - "핵심 요약": part6/summary.md
+    - "13강. 분산 운영체제": part6/chap13.md
+    - "14강. 운영체제 보안": part6/chap14.md
+    - "15강. 운영체제 사례": part6/chap15.md
+  - 기출문제:
+    - 2018년 1학기 기말: 기출/기출_2018.md
+    - 2019년 1학기 기말: 기출/기출_2019.md

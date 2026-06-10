@@ -1,0 +1,79 @@
+site_name: 인공지능 치트시트
+site_description: 방통대 인공지능 강의별 핵심 정리
+docs_dir: docs
+
+theme:
+  name: material
+  language: ko
+  palette:
+    - scheme: default
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: 다크모드로 전환
+    - scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: 라이트모드로 전환
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.sections
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
+
+plugins:
+  - search:
+      lang: ja
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.mark
+  - pymdownx.critic
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - def_list
+
+nav:
+  - 홈: index.md
+  - 강의별 치트시트:
+    - "[1강] 인공지능의 개요": 1강.md
+    - "[2강] 문제풀이(1) — 맹목적 탐색": 2강.md
+    - "[3강] 문제풀이(2) — 경험적 탐색": 3강.md
+    - "[4강] 게임트리": 4강.md
+    - "[5강] 지식과 인공지능": 5강.md
+    - "[6강] 논리에 의한 지식표현": 6강.md
+    - "[7강] 퍼지이론": 7강.md
+    - "[8강] 컴퓨터 시각과 패턴인식(1)": 8강.md
+    - "[9강] 컴퓨터 시각과 패턴인식(2)": 9강.md
+    - "[10강] 머신러닝(1)": 10강.md
+    - "[11강] 머신러닝(2)": 11강.md
+    - "[12강] 인공신경망(1)": 12강.md
+    - "[13강] 인공신경망(2)": 13강.md
+    - "[14강] 딥러닝(1) — CNN": 14강.md
+    - "[15강] 딥러닝(2) — ResNet·RNN·트랜스포머": 15강.md
+  - 기출문제 해설:
+    - "2018학년도 2학기": 기출/2018_2학기.md
+    - "2019학년도 2학기": 기출/2019_2학기.md
+  - 주제별 요약:
+    - "1강     | AI 개요 및 역사": summary/part1_ai_intro.md
+    - "2~4강   | 문제풀이와 탐색": summary/part2_search.md
+    - "5~7강   | 지식표현과 추론": summary/part3_knowledge.md
+    - "8~9강   | 컴퓨터 시각과 패턴인식": summary/part4_vision.md
+    - "10~11강 | 머신러닝": summary/part5_ml.md
+    - "12~15강 | 신경망과 딥러닝": summary/part6_nn_dl.md

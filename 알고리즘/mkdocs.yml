@@ -1,0 +1,73 @@
+site_name: 알고리즘 치트시트
+site_description: 방통대 알고리즘 강의별 핵심 정리
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: ko
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/weather-sunny
+        name: 다크모드로 전환
+    - scheme: slate
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/weather-night
+        name: 라이트모드로 전환
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
+
+plugins:
+  - search:
+      lang: ja
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.mark
+  - pymdownx.critic
+  - attr_list
+
+nav:
+  - 홈: index.md
+  - 강의별 치트시트:
+    - 1강 알고리즘 기초: 1강.md
+    - 2강 알고리즘 분석: 2강.md
+    - 3강 정렬 (1): 3강.md
+    - 4강 정렬 (2): 4강.md
+    - 5강 정렬 (3): 5강.md
+    - 6강 탐색 (1): 6강.md
+    - 7강 탐색 (2): 7강.md
+    - 8강 그래프 (1): 8강.md
+    - 9강 그래프 (2): 9강.md
+    - 10강 그래프 (3): 10강.md
+    - 11강 동적 프로그래밍: 11강.md
+    - 12강 스트링 알고리즘 (1): 12강.md
+    - 13강 스트링 알고리즘 (2): 13강.md
+    - 14강 스트링 알고리즘 (3): 14강.md
+    - 15강 NP-완전 문제: 15강.md
+  - 주제별 요약:
+    - 그래프 알고리즘 총정리: summary_graph.md
+    - 동적 프로그래밍 총정리: summary_dp.md
+    - 스트링 알고리즘 총정리: summary_string.md
+    - NP-완전 & 근사 알고리즘: summary_np.md
+  - 시험 준비:
+    - 주요 용어 정리: 주요용어.md
+    - 기말고사 대비문제 (풀이·해설): 기말고사대비문제.md

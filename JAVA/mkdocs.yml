@@ -1,0 +1,76 @@
+site_name: Java프로그래밍 치트시트
+site_description: 방통대 Java프로그래밍 강의별 핵심 정리 (출석대체시험 대비)
+docs_dir: docs
+
+theme:
+  name: material
+  language: ko
+  palette:
+    - scheme: default
+      primary: green
+      accent: green
+      toggle:
+        icon: material/weather-sunny
+        name: 다크모드로 전환
+    - scheme: slate
+      primary: green
+      accent: green
+      toggle:
+        icon: material/weather-night
+        name: 라이트모드로 전환
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.sections
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
+
+plugins:
+  - search:
+      lang: ja  # 한국어 토크나이저가 없어 일본어(CJK 지원)로 대체
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.mark
+  - pymdownx.critic
+  - attr_list
+
+nav:
+  - 홈: index.md
+  - 강의별 치트시트:
+    - 1강 Java와 객체지향 프로그래밍: 1강.md
+    - 2강 Java 기본 문법(1): 2강.md
+    - 3강 Java 기본 문법(2)+클래스(1): 3강.md
+    - 4강 클래스와 상속(2): 4강.md
+    - 5강 인터페이스와 다형성: 5강.md
+    - 6강 제네릭과 람다식: 6강.md
+    - 7강 패키지와 예외처리: 7강.md
+    - 8강 java.lang 패키지: 8강.md
+    - 9강 java.io 패키지와 스트림: 9강.md
+    - 10강 java.nio 패키지: 10강.md
+    - 11강 컬렉션(JCF): 11강.md
+    - 12강 컬렉션과 스트림: 12강.md
+    - 13강 멀티 스레드: 13강.md
+    - 14강 JDBC 프로그래밍: 14강.md
+    - 15강 라이브러리와 모듈: 15강.md
+  - 주제별 요약:
+    - java.lang 패키지 (8강): 요약/요약01_java_lang.md
+    - 입출력 스트림 (9~10강): 요약/요약02_io_nio.md
+    - 컬렉션과 스트림 (11~12강): 요약/요약03_collections_stream.md
+    - 멀티스레드·JDBC·모듈 (13~15강): 요약/요약04_thread_jdbc_module.md
+  - 기출문제:
+    - 2018년 1학기 기말: 기출/기출_2018.md
+    - 2019년 1학기 기말: 기출/기출_2019.md
+  - 통합 정리:
+    - 1~7강 통합본: 통합본_1~7강.md
+    - 8~15강 통합본: 통합본_8~15강.md
